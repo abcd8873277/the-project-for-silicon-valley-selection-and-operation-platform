@@ -4,8 +4,7 @@ import { createApp } from "vue";
 import App from "./App.vue";
 
 createApp(App).mount("#app");
-const aFunction = () => 
-    {
-    console.log("这里是一个未被格式化的箭头函数的示例");
-}
+const aFunction = () => {
+  console.log("这里是一个未被格式化的箭头函数的示例");
+};
 aFunction();

@@ -24,10 +24,10 @@
 </template>
 
 <script lang="ts" setup name="App">
-for (let i = 0; i < 10; i++)
-{
+for (let i = 0; i < 10; i++) {
   console.log(i);
 }
+let string = "This is a string"
 </script>
 
 <style scoped lang="scss">
