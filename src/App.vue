@@ -20,6 +20,7 @@
 <template>
   <div class="container">
     <h1>这里是根组件（App）</h1>
+    <h1>这里是新增的标题（被用于测试commitlint是否生效）</h1>
   </div>
 </template>
 
@@ -27,7 +28,7 @@
 for (let i = 0; i < 10; i++) {
   console.log(i);
 }
-let string = "This is a string"
+let string = "This is a string";
 </script>
 
 <style scoped lang="scss">
