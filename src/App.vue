@@ -1,43 +1,22 @@
-<!-- <template>
-  <div class="container">
-    <h1>这里是根组件（App）</h1>
-  </div>
-</template>
-
-<script lang="ts" setup name="App">
-</script>
-
-<style scoped lang="scss">
-.container {
-  width: 600px;
-  height: 400px;
-  background: black;
-  h1 {
-    color: white;
-  }
-}
-</style> -->
 <template>
-  <div class="container">
-    <h1>这里是根组件（App）</h1>
-    <h1>这里是新增的标题（被用于测试commitlint是否生效）</h1>
+  <div>
+    <!-- <h1>这里是根组件</h1> -->
+    <!-- 在此处放置“路由出口组件”，测试路由是否已被成功配置↓ -->
+    <router-view></router-view>
+     <!-- <el-icon>
+      <Plus/>
+     </el-icon> -->
   </div>
 </template>
 
 <script lang="ts" setup name="App">
-for (let i = 0; i < 10; i++) {
-  console.log(i);
-}
-let string = "This is a string";
+import { onMounted } from 'vue';
+import {requestLogin} from '@/api/user'
+/* onMounted(() => {
+  requestLogin({username:'admin',password:'111111'})
+}); */
 </script>
 
-<style scoped lang="scss">
-.container {
-  width: 600px;
-  height: 400px;
-  background: black;
-  h1 {
-    color: white;
-  }
-}
+<style scoped>
+
 </style>

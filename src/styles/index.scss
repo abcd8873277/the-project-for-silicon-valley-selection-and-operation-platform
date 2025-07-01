@@ -1,0 +1,20 @@
+// 使用css的“模块系统”导入“清除默认样式”的文件（reset.scss），把位于这个文件中的样式规则变为“全局样式”。
+   /* 注：在此处，虽然终端窗口中会输出警告——“Deprecation Warning [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.”（它被用于提醒开发者注意@import规则的弃用，并建议采取行动以避免未来的兼容性问题），但由于它不是报错，不会阻止项目页面在浏览器中的渲染，所以在目前开发者专注于编写本项目的情况下，可以不必理会↓ */
+@import './reset.scss';
+// 使用“scss全局变量”来定义样式规则（注1：设置变量时需要使用美元符号（“$”；注2：需要在“src/styles/variable.scss”中定义项目中将使用到的“scss全局变量”，否则插件“plugin:vite:css”将会不识别它们，在浏览器中报错说“[sass] Undefined variable”））↓
+// $color:red;
+// 在此处设置页面中的滚动条的外观↓
+::-webkit-scrollbar {
+   width:10px;
+}
+// 在此处设置页面中滚动条的滑块经过的轨道的样式↓
+::-webkit-scrollbar-track {
+   background: $base-menu-backgroundcolor;
+}
+// 在此处设置页面中滚动条的滑块的样式↓
+::-webkit-scrollbar-thumb {
+   background: $base-menu-backgroundcolor;
+   width:10px;
+   background: yellowgreen;
+   border-radius: 10px;
+}
